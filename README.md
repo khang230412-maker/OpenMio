@@ -4,11 +4,9 @@ Open-source repository for the Mio Client (Minecraft 1.21.1 Fabric utility mod),
 
 ## Build
 
-```sh
 export JAVA_HOME=$(/usr/libexec/java_home -v 21)   # Java 21
 ./gradlew runClient                                # launch with the mod loaded
 ./gradlew build                                    # build/libs/mioclient-1.0.jar
-```
 
 > Java 26 is **not** supported — Mixin 0.8.7's bundled ASM can't read class file major version 70 (`ClassNotFoundException: java.lang.System` during transform).
 
@@ -26,7 +24,6 @@ src/main/java/me/mioclient/
 ├── clickgui/        ClickGUI implementation
 └── command/         in-game commands and client utilities
 
-Markdown
 ## What works
 
 - 200+ modules registered, 36 commands, full ClickGUI with structured setting categories
@@ -37,19 +34,10 @@ Markdown
 
 The mod builds as a standalone Fabric artifact with no external loader dependencies. Once built, simply drop the output jar into your Minecraft `mods/` folder:
 
-```sh
 ./gradlew build
 cp build/libs/mioclient-1.0.jar /path/to/.minecraft/mods/
-For development testing, ./gradlew runClient launches the game directly with all modules, commands, and mixins loaded via standard Fabric entrypoints.
 
-## Runtime
-
-The mod builds as a standalone Fabric artifact with no external loader dependencies. Once built, simply drop the output jar into your Minecraft `mods/` folder:
-
-```sh
-./gradlew build
-cp build/libs/mioclient-1.0.jar /path/to/.minecraft/mods/
-For development testing, ./gradlew runClient launches the game directly with all modules, commands, and mixins loaded via standard Fabric entrypoints.
+For development testing, `./gradlew runClient` launches the game directly with all modules, commands, and mixins loaded via standard Fabric entrypoints.
 
 ## Development Workflow
 
