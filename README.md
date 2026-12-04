@@ -48,4 +48,4 @@ For development testing, `./gradlew runClient` launches the game directly with a
 
 ## License
 
-Released under the MIT License. See `LICENSE` for details.
+Released under the GNU General Public License v3.0 (GPL-3.0). See LICENSE for details.
